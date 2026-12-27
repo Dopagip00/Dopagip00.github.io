@@ -132,7 +132,7 @@ function render(){
  $('nav').innerHTML=Object.entries(menus).map(([t,i])=>btn('nav',icon(i)+t,page===t?'active':'',t)).join('')
  const main=page==='岗位看板',app=page==='我的申请'
  $('.hero').hidden=!main
- $('#stamp').innerHTML=icon('Clock3')+'北京时间每日 11:00 核查 <i></i> '+(db?'最近核查 '+esc(db.asOf):'读取中')
+ $('#stamp').innerHTML=icon('Clock3')+'北京时间每日 09:00 核查 <i></i> '+(db?'最近核查 '+esc(db.asOf):'读取中')
  $('#warning').textContent=warning||(db&&Date.now()-date(db.asOf.replace(' ','T'))>26*3600000?'最近一次核查已超过 26 小时，请以单位公告为准。':'')
  $('#stats').innerHTML=main?Object.entries(metrics).map(([t,i],idx)=>btn('metric',`<span class="block">${icon(i)}</span><span><span class="caption">${t}${idx===2?'<small>72 小时</small>':''}</span><strong>${db?items.filter(j=>match(j,t)).length:'—'}</strong></span>`,'metric c'+idx+(filter.state===t?' picked':''),t)).join(''):''
  if(page==='重点单位')return directory()
@@ -187,7 +187,7 @@ function directory(){
  $('#orgQ').oninput=show;show()
 }
 function historyPage(){
- $('#body').innerHTML=`<div class="panel padded"><h2>核查记录</h2><p class="explain">每日北京时间 11:00 启动检索，完成后发布结果。打开页面每分钟同步一次岗位库。时间以实际核查记录为准。</p>${(db?.log||[]).map(x=>`<article class="entry">${icon('CalendarCheck2')}<div><b>${esc(x.date)}</b><p>${esc(x.text)}</p></div></article>`).join('')}
+ $('#body').innerHTML=`<div class="panel padded"><h2>核查记录</h2><p class="explain">每日北京时间 09:00 启动检索，完成后发布结果。打开页面每分钟同步一次岗位库。时间以实际核查记录为准。</p>${(db?.log||[]).map(x=>`<article class="entry">${icon('CalendarCheck2')}<div><b>${esc(x.date)}</b><p>${esc(x.text)}</p></div></article>`).join('')}
  <h3>收录与统计口径</h3><p class="explain">面向计算机专业硕士，覆盖南宁市及所辖县市。学历门槛为本科及以上的岗位也会收录。专业方向、应届身份、社保、职称及工作经历仍需逐项核对。重点单位涵盖通信、电网、交通、能源、金融等行业，按岗位相关性呈现。</p>
  <p class="explain">仅将有明确报名窗口或单位仍提供有效投递入口的匹配岗位计为可报名。今天首次收录且在报名的标为新增。未来 72 小时内到期的标为即将截止。未列时分时，仅按当日结束归档，建议提前报名。未设截止日的岗位超过 3 天未复核、有截止日的岗位超过 7 天未复核，将暂列待核实。</p><p class="explain">按招聘单位、批次和职位代码去重，无代码时参考岗位名。待核实区可能含转载线索，公开平台无法确认余缺或需登录时请以原单位答复为准。收藏、备注、手动维护的岗位只在本机保存。</p></div>`
 }
