@@ -1,14 +1,94 @@
 {
   "schema": "NN-CS27-v1",
-  "asOf": "2026-12-27 10:48",
+  "asOf": "2026-12-27 11:44",
   "log": [
+    {
+      "schema": "NN-CS27-v1",
+      "date": "2026-12-27 11:44",
+      "text": "按计算机类专业重新核对官网岗位页、2027 届校招简章和南宁工作地，确认 2 个硕士起报岗位有投递入口。均为招满即止。"
+    },
     {
       "date": "2026-12-27",
       "schema": "NN-CS27-v1",
       "text": "按南宁、硕士起报、计算机技术专硕和 2027 届应届条件复核。当前未发现通过全部核验且仍可报名的岗位。"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "end": "",
+      "deadline": "招满即止",
+      "code": "J12363",
+      "batch": "2027 届校招",
+      "state": "报名中",
+      "kind": "国企",
+      "limit": "限应届",
+      "grad": "2027 届应届生",
+      "degree": "硕士及以上",
+      "city": "南宁",
+      "barrier": "",
+      "source": "单位招聘页",
+      "added": "2026-12-26",
+      "checked": "2026-12-27",
+      "id": "bt-J12363",
+      "org": "广西北投信创科技投资集团有限公司",
+      "role": "专业工程师",
+      "major": "计算机、网络工程、信息安全、人工智能等相关专业",
+      "group": "广西北投集团",
+      "published": "2026-10-09",
+      "count": "若干",
+      "memo": "需掌握网络配置与排障、Linux 或 Windows Server 运维、Shell 或 Python 脚本，了解安全加固，能编写技术文档。北投信创本次校招每人限报 1 个岗位。",
+      "notice": "https://bgigc.zhiye.com/campusxq?jobId=311191735",
+      "apply": "https://bgigc.zhiye.com/campusxq?jobId=311191735",
+      "more": "https://job.hust.edu.cn/zpinfo1/2434801.htm",
+      "review": "NN-CS27-v1",
+      "tier": "区属重点国企",
+      "route": "计算机类",
+      "verifiedAt": "2026-12-27T11:44",
+      "requirements": "已核对",
+      "gradProof": "北投集团 2027 届校招面向当届毕业生，须按期取得学历学位，学习期间无在职经历、劳动聘用关系及社保缴费。",
+      "majorProof": "岗位明确接受计算机及相关专业，学历要求为硕士及以上。未限定单一学科代码。",
+      "employerProof": "北投信创为广西北投集团全资子公司，主营数字化、人工智能和信息系统服务。",
+      "ownerUrl": "https://eie.scu.edu.cn/info/1057/15365.htm",
+      "entryProof": "官网南宁校招列表和岗位页均在列，工作地为南宁市，当前有投递入口。招满即止。"
+    },
+    {
+      "end": "",
+      "deadline": "招满即止",
+      "code": "J12332",
+      "batch": "2027 届校招",
+      "state": "报名中",
+      "kind": "国企",
+      "limit": "限应届",
+      "grad": "2027 届应届生",
+      "degree": "硕士及以上",
+      "city": "南宁",
+      "barrier": "",
+      "source": "单位招聘页",
+      "added": "2026-12-26",
+      "checked": "2026-12-27",
+      "id": "bt-J12332",
+      "org": "广西交通设计集团有限公司",
+      "role": "软件开发工程师岗",
+      "major": "计算机科学与技术、软件工程、人工智能、电子信息类、机械工程或土木工程信息化、自动化等",
+      "group": "广西北投集团",
+      "published": "2026-09-09",
+      "count": "2 人",
+      "memo": "本硕专业方向须连贯。需熟悉 Python、C++、Java 或 C# 之一，掌握机器学习基础和至少一种深度学习框架。AI、几何计算或 BIM 项目经历优先。集团每人最多投递 6 岗。",
+      "notice": "https://bgigc.zhiye.com/campusxq?jobId=311184004",
+      "apply": "https://bgigc.zhiye.com/campusxq?jobId=311184004",
+      "more": "https://job.hust.edu.cn/zpinfo1/2434801.htm",
+      "review": "NN-CS27-v1",
+      "tier": "区属重点国企",
+      "route": "计算机类",
+      "verifiedAt": "2026-12-27T11:44",
+      "requirements": "已核对",
+      "gradProof": "北投集团 2027 届校招面向当届毕业生，须按期取得学历学位，学习期间无在职经历、劳动聘用关系及社保缴费。",
+      "majorProof": "接受计算机科学与技术、软件工程、人工智能、电子信息类等相关专业。按计算机类匹配，本硕方向须连贯。",
+      "employerProof": "广西交通设计集团为广西北投集团核心直属企业，业务包括交通工程设计和数字交通。",
+      "ownerUrl": "https://m.gaoxiaojob.com/announcement/detail/437218.html",
+      "entryProof": "岗位出现在官网南宁校招列表，详情同时列广西及南宁市，当前有投递入口。最终安排以单位为准。"
+    }
+  ],
   "history": [
     {
       "id": "gxjt-ai",
@@ -67,16 +147,6 @@
     },
     {
       "id": "customs",
-      "added": "2026-12-26",
-      "checked": "2026-12-26"
-    },
-    {
-      "id": "bt-J12332",
-      "added": "2026-12-26",
-      "checked": "2026-12-26"
-    },
-    {
-      "id": "bt-J12363",
       "added": "2026-12-26",
       "checked": "2026-12-26"
     },
